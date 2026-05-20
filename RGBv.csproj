@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+<PropertyGroup>
+  <OutputType>Exe</OutputType>
+  <TargetFramework>net8.0</TargetFramework>
+  <AssemblyName>rgbv</AssemblyName>
+  <RootNamespace></RootNamespace>
+  <Nullable>enable</Nullable>
+  <ImplicitUsings>enable</ImplicitUsings>
+  <DebugType>none</DebugType>
+  <DebugSymbols>false</DebugSymbols>
+  <Optimize>true</Optimize>
+  <Deterministic>true</Deterministic>
+</PropertyGroup>
+
+<ItemGroup>
+  <Compile Remove="obj\**\*.cs;obj-cli\**\*.cs;bin\**\*.cs" />
+  <None Remove="obj\**\*;obj-cli\**\*;bin\**\*" />
+</ItemGroup>
+
+
+</Project>

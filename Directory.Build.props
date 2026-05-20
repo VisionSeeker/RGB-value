@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <BaseOutputPath>bin-cli\</BaseOutputPath>
+    <BaseIntermediateOutputPath>obj-cli\</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>obj-cli\</MSBuildProjectExtensionsPath>
+  </PropertyGroup>
+</Project>
